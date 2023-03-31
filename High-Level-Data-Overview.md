@@ -1,4 +1,4 @@
-The fundamental resource in Ectobi is a Schema. 
+The fundamental resource in Ectobi is a Schema consisting of Fields.
 
 ## Schema
 
